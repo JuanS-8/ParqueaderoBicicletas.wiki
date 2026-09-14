@@ -1,6 +1,6 @@
 ## Proyecto de gestion de bicicletas
 
-Proyecto que utiliza patrón de paquetes y se encarga del ingreso al parqueadero de bicicletas cumpliendo con los requerimientos dados previamente.
+Sistema para la gestión de un parqueadero de bicicletas, desarrollado aplicando patrones de diseño de creación de objetos (patrón de fábrica/Factory). El sistema administra el ciclo completo de uso del parqueadero: ingreso, permanencia, salida, cobro y liberación de cupos.
 
 Componentes tecnicos
 * Lenguaje
