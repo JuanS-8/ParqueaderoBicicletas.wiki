@@ -1,3 +1,3 @@
 ## Diseño Conceptual
 
-<img width="931" height="541" alt="image" src="https://github.com/user-attachments/assets/2e936eb9-6754-438d-9364-8836971edf32" />
+<img width="945" height="726" alt="image" src="https://github.com/user-attachments/assets/e66bd69a-5963-429e-bd4e-157bbf450e9e" />
